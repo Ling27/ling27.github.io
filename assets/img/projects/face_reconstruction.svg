@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect width="1200" height="560" fill="#fff"/>
+<g fill="none" stroke="#0070c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="95" y="115" width="180" height="310" rx="24" fill="#f3f8fc"/><path d="M165 137H205"/>
+<ellipse cx="185" cy="270" rx="52" ry="70"/><path d="M165 255h.1M205 255h.1" stroke-width="9"/><path d="M185 262v22h-8M167 303q18 14 36 0" stroke-width="4"/>
+<path d="M118 200v-20h20M252 200v-20h-20M118 340v20h20M252 340v20h-20" stroke-width="4"/>
+<rect x="435" y="115" width="310" height="130" rx="16" fill="#f3f8fc"/><rect x="435" y="295" width="310" height="130" rx="16" fill="#f3f8fc"/>
+<ellipse cx="1010" cy="270" rx="112" ry="150" fill="#eaf4fb"/>
+<g stroke-width="2.5"><ellipse cx="1010" cy="270" rx="38" ry="150"/><ellipse cx="1010" cy="270" rx="78" ry="150"/><path d="M1010 120V420M934 160q76 30 152 0M907 210q103 38 206 0M898 270q112 42 224 0M907 330q103 38 206 0M934 380q76 30 152 0"/></g>
+<path d="M300 270H365M365 270C395 270 385 180 415 180M365 270C395 270 385 360 415 360M765 180C815 180 795 270 835 270M765 360C815 360 795 270 835 270H860"/></g>
+<g fill="#0070c0"><path d="M412 170l20 10-20 10zM412 350l20 10-20 10zM857 260l20 10-20 10z"/></g>
+<g fill="#222"><text x="590" y="172" font-size="28" font-weight="bold">FLAME</text><text x="590" y="209" font-size="24">geometry prior</text><text x="590" y="352" font-size="28" font-weight="bold">TensoRF</text><text x="590" y="389" font-size="24">radiance-field appearance</text>
+<text x="185" y="480" font-size="26">Smartphone video</text><text x="1010" y="480" font-size="26">3D portrait</text></g></svg>

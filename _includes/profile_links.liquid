@@ -1,0 +1,29 @@
+{%- comment -%} The address is never written in the page: the script joins the encoded parts only after a click. {%- endcomment -%}
+<div class="profile-links">
+  <button type="button" class="pl-btn" id="email-btn" data-a="NzJnbmlsaWwubm55bA==" data-b="bW9jLmxpYW1n" aria-live="polite">
+    <i class="fa-solid fa-envelope"></i> <span>Show email</span>
+  </button>
+  <a class="pl-btn" href="https://www.linkedin.com/in/ling-li-23153b170"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+  <a class="pl-btn" href="https://scholar.google.com/citations?user=a9ULJp4AAAAJ"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+  <a class="pl-btn" href="https://github.com/ling27"><i class="fa-brands fa-github"></i> GitHub</a>
+  <a class="pl-btn" href="https://ling27.github.io/human-centric-vision-demos/"><i class="fa-solid fa-images"></i> Research portfolio</a>
+</div>
+<script>
+  document.getElementById("email-btn").addEventListener(
+    "click",
+    function () {
+      var d = function (s) {
+        return atob(s).split("").reverse().join("");
+      };
+      var addr = d(this.dataset.a) + String.fromCharCode(64) + d(this.dataset.b);
+      var link = document.createElement("a");
+      link.className = "pl-btn";
+      link.id = "email-link";
+      link.href = "mail" + "to:" + addr;
+      link.textContent = addr;
+      this.replaceWith(link);
+      link.focus();
+    },
+    { once: true }
+  );
+</script>
